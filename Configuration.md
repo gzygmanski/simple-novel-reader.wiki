@@ -9,6 +9,7 @@ speed_mode = on/off # enters speed reading mode
 highlight = on/off # shows colored speech
 double_page = on/off # enters double page view
 justify_full = on/off # fully justify text
+hyphenation = on/off
 horizontal_padding = [0-9]+ # default: 2; If the value is greater than possible, the application will use the maximum value
 vertical_padding = [0-9]+ # same here
 pe_multiplier = [0.2-0.4] # perception expander line position
