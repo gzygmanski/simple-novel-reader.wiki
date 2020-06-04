@@ -19,6 +19,7 @@ Speed reading mode:           s
 Highlight speech:             v
 Double page:                  d
 Justify text:                 f
+Hyphenation:                  e
 ```
 ### Open modules:
 ```
