@@ -48,7 +48,7 @@ Clear quickmark:              c, then [1-9] or a
 ```
 ### Bookmarks
 ```
-Create bookmark:              B
+Create bookmark:              B, M
 In bookmark module:
 - remove bookmark:            x
 - open description:           d, l
